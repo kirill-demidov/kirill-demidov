@@ -20,6 +20,9 @@ An electoral mandate distribution calculator with interactive visualization.
 ### 📰 [NewsPulse](https://github.com/kirill-demidov/NewsPulse)
 A news aggregator with sentiment analysis and personalized recommendations.
 
+### 🗄️ [BigQuery Metadata Manager](https://github.com/kirill-demidov/bigquery-metadata-manager)
+Automatic generation of descriptions for BigQuery tables and columns using OpenAI GPT-4o-mini. Features a web interface for viewing, editing, and generating metadata, with automatic synchronization between BigQuery schema and meta-tables, built-in security for sensitive data masking, and optimized batch processing.
+
 
 …and a few more experiments mixing code, design, and data.
 
