@@ -1,36 +1,32 @@
 # 👋 Hi! I'm Kirill Demidov
 
-## 🚀 Data Enthusiast & Engineer
+## 🚀 Data Engineer
 
-I'm passionate about working with data across industries — from gaming and urban analytics to automation tools and bots.
-I enjoy turning raw data into clear insights, building reliable pipelines, and creating tools people actually use.
+I build data pipelines and the tools around them — ETL, Big Data and automation — currently as Data Engineer Team Lead at GOAT Entertainment Studios in Tel Aviv, Israel.
 
-Currently based in Tel Aviv, Israel, working at GOAT Entertainment Studios — where I dive into ETL, Big Data, and automation every day.
-For me, data engineering isn't just about moving numbers around — it's about solving real problems in smarter, faster ways.
+I've worked with data across industries, from gaming and urban analytics to bots and developer tooling. What I care about is turning raw data into something people can actually act on, and building things that keep working after I stop looking at them.
 
+- 📜 **US Patent 10,838,836** — [Data acquisition and processing platform for IoT analysis and control](https://patents.google.com/patent/US10838836B2/)
+- 📄 **[Full CV](https://kirill-demidov.github.io/json_cv)** — experience, stack and certifications
 
-## 🎯 A few projects I'm proud of
+## 🎯 Projects
 
-### 🤖 [Maps to Waze Bot](https://github.com/kirill-demidov/maps-to-waze-bot)
-A Telegram bot that instantly converts Google Maps links into Waze navigation. Saves time for drivers everywhere.
+| | |
+|---|---|
+| 🖥️ **[Agent Board](https://github.com/kirill-demidov/agent-board)** | A board for AI coding agents: every running session as a card, with take-over and full-text search across past conversations. Fork with a CSRF fix for the local API. |
+| 🤖 **[Maps to Waze Bot](https://github.com/kirill-demidov/maps-to-waze-bot)** | Telegram bot converting Google Maps links and coordinates into Waze navigation. Bilingual, Dockerised, in daily use. |
+| 📊 **[Mandate Allocation Calculator](https://github.com/kirill-demidov/mandate-allocation-calculator)** | Turns election results into parliamentary seats across several allocation methods — Hare, Droop, Sainte-Laguë — so systems can be compared on the same votes. |
+| 🗄️ **[BigQuery Metadata Manager](https://github.com/kirill-demidov/bigquery-metadata-manager)** | Generates table and column descriptions for BigQuery with an LLM, with a web UI to review them before anything is written back. Masks sensitive data, batches its work. |
+| 🧾 **[Gmail Receipt Scanner](https://github.com/kirill-demidov/gmail-receipt-scanner)** | Finds receipts, invoices and bills in a mailbox and extracts structured data from them, scanned attachments included, across several languages. |
+| 🗳️ **[Knesset Election Results](https://github.com/kirill-demidov/israel_elections_row_data)** | Raw Israeli election data from the Central Elections Committee, packaged as a queryable DuckDB database instead of scraped spreadsheets. |
+| 📰 **[NewsPulse](https://github.com/kirill-demidov/NewsPulse)** | Multilingual news aggregation pipeline with a REST API over the results. |
 
-### 📊 [Mandate Allocation Calculator](https://github.com/kirill-demidov/mandate-allocation-calculator)
-An electoral mandate distribution calculator with interactive visualization.
+…and a few more experiments mixing code, design and data.
 
-### 📰 [NewsPulse](https://github.com/kirill-demidov/NewsPulse)
-A news aggregator with sentiment analysis and personalized recommendations.
-
-### 🗄️ [BigQuery Metadata Manager](https://github.com/kirill-demidov/bigquery-metadata-manager)
-Automatic generation of descriptions for BigQuery tables and columns using OpenAI GPT-4o-mini. Features a web interface for viewing, editing, and generating metadata, with automatic synchronization between BigQuery schema and meta-tables, built-in security for sensitive data masking, and optimized batch processing.
-
-
-…and a few more experiments mixing code, design, and data.
-
-## 📚 Articles & Patent
+## 📚 Writing
 
 - [Merge in BigQuery and DML Limits: How to Overcome Upsert Restrictions](https://medium.com/@kirill-demidov/merge-in-bigquery-and-dml-limits-how-to-overcome-upsert-restrictions)
 - [Alleviating the Headaches of Data Schema Changes for Engineers](https://medium.com/@kirill-demidov/alleviating-the-headaches-of-data-schema-changes-for-engineers)
-- **Patent**: [Data acquisition and processing platform for IoT analysis and control](https://patents.google.com/patent/US10838836B2/) - US Patent 10,838,836
 
 ## 📈 GitHub Stats
 
@@ -40,10 +36,6 @@ Automatic generation of descriptions for BigQuery tables and columns using OpenA
 
 ## 📫 Let's connect
 
-- **Telegram**: [@kirill_demidov](https://t.me/kirill_demidov)
 - **LinkedIn**: [Kirill Demidov](https://linkedin.com/in/kirill-demidov-72711317/)
+- **Telegram**: [@kirill_demidov](https://t.me/kirill_demidov)
 - **Email**: kirill.demidov@gmail.com
-
----
-
-⭐ If you liked my projects, don't forget to star them!
