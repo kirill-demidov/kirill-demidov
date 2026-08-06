@@ -6,7 +6,7 @@ I build data pipelines and the tools around them — ETL, Big Data and automatio
 
 I've worked with data across industries, from gaming and urban analytics to bots and developer tooling. What I care about is turning raw data into something people can actually act on, and building things that keep working after I stop looking at them.
 
-- 📜 **US Patent 10,838,836** — [Data acquisition and processing platform for IoT analysis and control](https://patents.google.com/patent/US10838836B2/)
+- 📜 **US Patent 10,838,836** — [Data acquisition and processing platform for internet of things analysis and control](https://patents.google.com/patent/US10838836B1/en)
 - 📄 **[Full CV](https://kirill-demidov.github.io/json_cv)** — experience, stack and certifications
 
 ## 🎯 Projects
