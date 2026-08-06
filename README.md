@@ -25,8 +25,8 @@ I've worked with data across industries, from gaming and urban analytics to bots
 
 ## 📚 Writing
 
-- [Merge in BigQuery and DML Limits: How to Overcome Upsert Restrictions](https://medium.com/@kirill-demidov/merge-in-bigquery-and-dml-limits-how-to-overcome-upsert-restrictions)
-- [Alleviating the Headaches of Data Schema Changes for Engineers](https://medium.com/@kirill-demidov/alleviating-the-headaches-of-data-schema-changes-for-engineers)
+- [Merge in BigQuery and DML Limits: How to Overcome Upsert Restrictions](https://medium.com/@kirkademidov/merge-in-bigquery-and-dml-limits-how-to-overcome-upsert-restrictions-dc7507d6d997)
+- [Alleviating the Headaches of Data Schema Changes for Engineers](https://medium.com/@kirkademidov/alleviating-the-headaches-of-data-schema-changes-for-engineers)
 
 ## 📈 GitHub Stats
 
