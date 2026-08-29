@@ -23,6 +23,18 @@ I've worked with data across industries, from gaming and urban analytics to bots
 
 …and a few more experiments mixing code, design and data.
 
+## 🗂️ Browse by area
+
+Repositories are tagged by topic — click through to see everything in an area:
+
+| Area | | |
+|---|---|---|
+| 🏛️ **[`sozd`](https://github.com/kirill-demidov?tab=repositories&q=&type=&language=&sort=&topic=sozd)** | Russian State Duma legislative analytics | scraper, dbt models, MCP server, chat UI, backups |
+| 🇮🇱 **[`israel-data`](https://github.com/kirill-demidov?tab=repositories&q=&type=&language=&sort=&topic=israel-data)** | Israeli public data | elections, Knesset, budget, census, mandate math |
+| 🤖 **[`ai-tooling`](https://github.com/kirill-demidov?tab=repositories&q=&type=&language=&sort=&topic=ai-tooling)** | Tooling around LLM agents and cloud cost | agent board, token dashboard, MCP UI, BigQuery metadata |
+| 📰 **[`news-data`](https://github.com/kirill-demidov?tab=repositories&q=&type=&language=&sort=&topic=news-data)** | News and article pipelines | GDELT, NewsPulse, RAS article search |
+| 🎒 **[`personal`](https://github.com/kirill-demidov?tab=repositories&q=&type=&language=&sort=&topic=personal)** | Side projects and family things | CV, travel journal, bots, small web apps |
+
 ## 📚 Writing
 
 - [Merge in BigQuery and DML Limits: How to Overcome Upsert Restrictions](https://medium.com/@kirkademidov/merge-in-bigquery-and-dml-limits-how-to-overcome-upsert-restrictions-dc7507d6d997)
